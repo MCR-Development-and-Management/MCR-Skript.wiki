@@ -68,3 +68,9 @@
 #### mcr-headcouncil (Given to the MCR Head Council)
 
 #### mcr-creator (Given to the creators of MCR)
+
+#### mcr-creator2 (Given to the creators of MCR)
+
+#### mcr-creator-NaiculS (Given to one of the creators of MCR, NaiculS)
+
+#### mcr-creator-Drawfull (Given to one of the creators of MCR, Drawfull)
