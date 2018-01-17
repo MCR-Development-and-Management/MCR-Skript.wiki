@@ -19,10 +19,10 @@
  -- Installation
 
 ### Miscellaneous
--- [Track ID's](https://github.com/NaiculS/MCR/wiki/Track-ID's)
+ -- [Track ID's](https://github.com/NaiculS/MCR/wiki/Track-ID's)
 
--- [Cosmetic ID's](https://github.com/NaiculS/MCR/wiki/Cosmetic-ID's)
+ -- [Cosmetic ID's](https://github.com/NaiculS/MCR/wiki/Cosmetic-ID's)
 
- -- [Donate to the project]
+ -- Donate to the project
 
  -- [Join Discord](https://discordapp.com/invite/)
