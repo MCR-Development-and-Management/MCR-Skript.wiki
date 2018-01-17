@@ -9,6 +9,10 @@
 
 #### aprilfools-2017
 ![](http://i.imgur.com/8TJE4Xz.png)
+#### holiday-cheer
+
+#### treasure-hunter
+
 #### gotta-go
 ![](http://i.imgur.com/sMLZAja.png)
 #### leveler
@@ -21,14 +25,18 @@
 ![](http://i.imgur.com/VQ2fhMX.png)
 #### peaceful
 ![](http://i.imgur.com/OWCRSSE.png)
+#### perfectionist
+
 #### power-play
 ![](http://i.imgur.com/RUAwywl.png)
 #### sweet-tooth
-#### CURRENTLY GLITCHED
+
 #### unlucky
 ![](http://i.imgur.com/y97Y1LL.png)
 #### warrior
 ![](http://i.imgur.com/dWQmnKB.png)
+#### santas-helper
+
 
 ***
 
@@ -36,5 +44,27 @@
 
 ****
 
-#### leader
+#### staff-trainee
+
+#### staff-moderator
+
+#### staff-sr_moderator
+
+#### staff-leader
 ![](http://i.imgur.com/217tno6.png)
+
+***
+
+# MCR SPECIFIC
+
+***
+
+#### mcr-patreon
+
+#### mcr-staff
+
+#### mcr-dev
+
+#### mcr-headcouncil
+
+#### mcr-creator
