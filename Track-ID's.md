@@ -59,12 +59,12 @@
 
 ***
 
-#### mcr-patreon
+#### mcr-patreon (Given to patreons of MCR)
 
-#### mcr-staff
+#### mcr-staff (Given to staff of MCR)
 
-#### mcr-dev
+#### mcr-dev (Given to the developers of MCR)
 
-#### mcr-headcouncil
+#### mcr-headcouncil (Given to the MCR Head Council)
 
-#### mcr-creator
+#### mcr-creator (Given to the creators of MCR)
