@@ -1,30 +1,30 @@
 # Wiki Directory
-## [Home](https://github.com/WheezyGold7931/Mineplex-Core/wiki)
+## [Home](https://github.com/NaiculS/MCR/wiki)
 ### Documentation
- -- [Commands and Permissions](https://github.com/WheezyGold7931/Mineplex-Core/wiki/Commands-and-Permissions)
+ -- [Commands and Permissions](https://github.com/NaiculS/MCR/wiki/Commands-and-Permissions)
 
- -- [API](https://github.com/WheezyGold7931/Mineplex-Core/wiki/API)
+ -- [API](https://github.com/NaiculS/MCR/wiki/API)
 
- -- [config.yml](https://github.com/WheezyGold7931/Mineplex-Core/wiki/Config-File)
+ -- [config.yml](https://github.com/NaiculS/MCR/wiki/Config-File)
 
  -- GWEN Discord Bot
 
 ### Tutorials
- -- [MySQL Setup](https://github.com/WheezyGold7931/Mineplex-Core/wiki/MySQL)
+ -- [MySQL Setup](https://github.com/NaiculS/MCR/wiki/MySQL)
 
  -- Carl the Creeper
 
- -- [Treasure Plots](https://github.com/WheezyGold7931/Mineplex-Core/wiki/Treasure-Plots)
+ -- [Treasure Plots](https://github.com/NaiculS/MCR/wiki/Treasure-Plots)
 
  -- Installation
 
 ### Miscellaneous
--- [Track ID's](https://github.com/WheezyGold7931/Mineplex-Core/wiki/Track-ID's)
+-- [Track ID's](https://github.com/NaiculS/MCR/wiki/Track-ID's)
 
--- [Cosmetic ID's](https://github.com/WheezyGold7931/Mineplex-Core/wiki/Cosmetic-ID's)
+-- [Cosmetic ID's](https://github.com/NaiculS/MCR/wiki/Cosmetic-ID's)
 
- -- [Donate to WheezyGold](https://www.patreon.com/WheezyGold7931)
+ -- [Donate to the project]
 
- -- [Join Discord](https://discordapp.com/invite/WZbx2Wz)
+ -- [Join Discord](https://discordapp.com/invite/)
 
- -- [Link your discord account to the test server](https://github.com/WheezyGold7931/Mineplex-Core/wiki/Link-discord)
+ -- [Link your discord account to the test server](https://github.com/NaiculS/MCR/wiki/Link-discord)
