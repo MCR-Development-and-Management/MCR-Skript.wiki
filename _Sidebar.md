@@ -26,5 +26,3 @@
  -- [Donate to the project]
 
  -- [Join Discord](https://discordapp.com/invite/)
-
- -- [Link your discord account to the test server](https://github.com/NaiculS/MCR/wiki/Link-discord)
