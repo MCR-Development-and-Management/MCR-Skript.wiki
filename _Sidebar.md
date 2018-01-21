@@ -12,7 +12,7 @@
 ### Tutorials
  -- [MySQL Setup](https://github.com/NaiculS/MCR/wiki/MySQL)
 
- -- Carl the Creeper
+ -- [Carl the Creeper](https://github.com/NaiculS/MCR/wiki/Carl-the-Creeper)
 
  -- [Treasure Plots](https://github.com/NaiculS/MCR/wiki/Treasure-Plots)
 
