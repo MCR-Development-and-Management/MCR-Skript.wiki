@@ -1,4 +1,4 @@
-# CARL THE CREEPER
+# Carl the Creeper
 #### Let players use carl for rewards on your server!
 
 ***
