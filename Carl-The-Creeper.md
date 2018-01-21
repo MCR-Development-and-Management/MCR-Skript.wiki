@@ -3,10 +3,16 @@
 
 ***
 
+## Video:
+
+#### WIP
+
+***
+
 ## Commands:
 
 ##### `/mpcore Carl`
-##### _(Make sure to be standing where you want carl)_
+##### _Summons carl where you are standing._
 
 ##### `/ticket <player> <amount>`
 ##### _Give the target player a certain amount of carl spinner tickets._
